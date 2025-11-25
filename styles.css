@@ -1,0 +1,88 @@
+ * {
+     margin: 0;
+     padding: 0;
+ }
+
+ body {
+     background-image: url(p1.jpg);
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     background-attachment: fixed;
+ }
+
+ .menu-bar ul {
+     text-align: center;
+     background-color: #87c1d9;
+     display: flex;
+     list-style: none;
+ }
+
+ .menu-bar>ul>li {
+     width: 30%;
+     padding: 0 20px;
+     margin: 0px;
+     cursor: pointer;
+     font-family: sans-serif;
+     text-transform: uppercase;
+ }
+
+ .menu-bar ul li a {
+     text-decoration: none;
+     color: #4b5455;
+     font-size: 14px;
+     padding: 14px;
+     display: inline-block;
+     position: relative;
+ }
+
+ .menu-bar ul li a:hover {
+     background-color: #43311d;
+     color: #fff;
+ }
+
+ .menu-bar>ul>li:hover>a {
+     background-color: #43311d;
+     color: #fff;
+ }
+
+ .sub-menu {
+     display: none;
+ }
+
+ .menu-bar ul li:hover .sub-menu {
+     display: block;
+     position: absolute;
+     top: 3.5%;
+     left: 45.2%;
+     width: 285px;
+ }
+
+ .menu-bar ul li:hover .sub-menu ul {
+     display: block;
+     margin: 10px;
+ }
+
+ .menu-bar ul li:hover .sub-menu ul li {
+     padding: 1px;
+     border-bottom: 1px solid #fff;
+     text-align: left;
+ }
+
+ .menu-bar ul li:hover .sub-menu ul li:last-child {
+     border: none;
+ }
+
+ .menu-bar ul li:hover .sub-menu ul li:hover {
+     color: #fff;
+     background-color: #43311d;
+ }
+ @media (max-width : 1025px) {
+    .menu-bar ul {
+     text-align: center;
+     background-color: #87c1d9;
+     display: flex;
+     list-style: none;
+     width:max-content;
+    }
+}
